@@ -34,11 +34,13 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🚀 Featured projects
+## 🚀 Projects
+
+_All three are actively being built. Follow along!_
 
 | Project | What it is |
 |---|---|
-| [Projects-on-Machine-learning](https://github.com/abd-ds/Projects-on-Machine-learning) | End-to-end regression & classification with Random Forest, XGBoost, CatBoost and KNN, including tuning and evaluation |
+| [Projects-on-Machine-learning](https://github.com/abd-ds/Projects-on-Machine-learning) | 🚧 Regression & classification with Random Forest, XGBoost, CatBoost and KNN, with tuning and evaluation |
 | [ml-model-serving-api](https://github.com/abd-ds/ml-model-serving-api) | 🚧 Serving an ML model as a REST API with FastAPI and Docker |
 | [pytorch-image-classifier](https://github.com/abd-ds/pytorch-image-classifier) | 🚧 Training an image classifier with PyTorch and transfer learning |
 
